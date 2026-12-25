@@ -2,8 +2,6 @@
 
 #pragma once
 
-#include "keyboards/peamk_wired/vik/config.vik.pre.h"
-
 #define EE_HANDS
 
 #define VIK_SPI_DRIVER   SPID1
@@ -25,5 +23,3 @@
 #define SERIAL_USART_PIN_SWAP
 #define SERIAL_USART_TX_PIN GP0
 #define SERIAL_USART_RX_PIN GP1
-
-#include "keyboards/peamk_wired/vik/config.vik.post.h"

@@ -23,7 +23,7 @@
 # VIK_AZOTEQ_RIGHT
 # VIK_EC11_EVQWGD001_RIGHT
 
-VIK_PATH=$(KEYBOARD_PATH_1)/vik
+VIK_PATH := $(MODULE_PATH_VIK)
 
 # Up front rules
 include $(VIK_PATH)/rules.vik.pre.mk
