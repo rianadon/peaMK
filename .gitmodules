@@ -1,3 +1,6 @@
 [submodule "qmk/modules/rianadon/vik"]
 	path = qmk/modules/rianadon/vik
 	url = https://github.com/rianadon/qmk-vik-module
+[submodule "qmk/modules/rianadon/swizzle_split"]
+	path = qmk/modules/rianadon/swizzle_split
+	url = https://github.com/rianadon/qmk-swizzle-split

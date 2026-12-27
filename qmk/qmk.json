@@ -9,5 +9,9 @@
         ["peamk_wired", "default", {"MAKECMDGOALS":"uf2-split-right","TARGET":"peamk_wired_v5_c2r_right"}],
         ["peamk_wired", "row2col", {"MAKECMDGOALS":"uf2-split-left","TARGET":"peamk_wired_v5_r2c_left"}],
         ["peamk_wired", "row2col", {"MAKECMDGOALS":"uf2-split-right","TARGET":"peamk_wired_v5_r2c_right"}],
+        ["peamk_wired", "swizzle", {"MAKECMDGOALS":"uf2-split-left","TARGET":"peamk_wired_swizzle_c2r_left"}],
+        ["peamk_wired", "swizzle", {"MAKECMDGOALS":"uf2-split-right","TARGET":"peamk_wired_swizzle_c2r_right"}],
+        ["peamk_wired", "swizzle_row2col", {"MAKECMDGOALS":"uf2-split-left","TARGET":"peamk_wired_swizzle_r2c_left"}],
+        ["peamk_wired", "swizzle_row2col", {"MAKECMDGOALS":"uf2-split-right","TARGET":"peamk_wired_swizzle_r2c_right"}],
     ]
 }
