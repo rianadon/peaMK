@@ -1,0 +1,3 @@
+[submodule "qmk/modules/rianadon/vik"]
+	path = qmk/modules/rianadon/vik
+	url = https://github.com/rianadon/qmk-vik-module
